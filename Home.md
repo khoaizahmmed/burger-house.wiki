@@ -1,7 +1,7 @@
 Welcome to the burger-house wiki!
 # **Project name :** Burger House
 ### A restaurant which have some burgers to order and payment with stripe .
-**Technology Use :**`</br>`
+**Technology Use :**
 **Font-end:**  Html ,CSS ,Bootstrap .
 **Back-end :** NodeJS, Express .
 **Database :** MySQL
